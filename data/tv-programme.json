@@ -5,7 +5,7 @@
     "updated_at": "2026-11-28",
     "note": "Généré automatiquement depuis un flux XMLTV. Éditable à la main si besoin.",
     "source": "XMLTV — https://raw.githubusercontent.com/crisvale/channels-and-epg/main/epg/france.xml.gz",
-    "generated_at": "2026-11-28 13:59"
+    "generated_at": "2026-11-28 22:02"
   },
   "abonnement": {
     "disponibles": [
@@ -379,12 +379,12 @@
     },
     {
       "date": "2026-11-28",
-      "heure": "07:50",
+      "heure": "07:42",
       "categorie": "foot",
       "competition": "Football : Ligue Europa",
       "affiche": "Football : Ligue Europa",
       "chaine": "Canal+ Foot",
-      "duree_min": 105
+      "duree_min": 113
     },
     {
       "date": "2026-11-28",
@@ -919,7 +919,7 @@
     },
     {
       "date": "2026-11-28",
-      "heure": "18:32",
+      "heure": "18:33",
       "categorie": "sport",
       "competition": "Voile : Grand Prix d'Abu Dhabi",
       "affiche": "Voile : Grand Prix d'Abu Dhabi",
@@ -1734,16 +1734,16 @@
       "competition": "beIN SPORTS, le plus grand des spectacles",
       "affiche": "beIN SPORTS, le plus grand des spectacles",
       "chaine": "beIN Sports Max 6",
-      "duree_min": 385
+      "duree_min": 840
     },
     {
       "date": "2026-11-29",
-      "heure": "19:28",
+      "heure": "19:27",
       "categorie": "foot",
       "competition": "Canal Football Club",
       "affiche": "Canal Football Club",
-      "chaine": "Canal+",
-      "duree_min": 57
+      "chaine": "Canal+ Foot",
+      "duree_min": 56
     },
     {
       "date": "2026-11-29",
@@ -1783,12 +1783,12 @@
     },
     {
       "date": "2026-11-29",
-      "heure": "20:22",
+      "heure": "20:23",
       "categorie": "autre",
       "competition": "Intérieur sport",
       "affiche": "Intérieur sport",
       "chaine": "Canal+ Foot",
-      "duree_min": 33
+      "duree_min": 32
     },
     {
       "date": "2026-11-29",
@@ -1806,7 +1806,7 @@
       "competition": "Marseille, la révolution Tapie",
       "affiche": "Marseille, la révolution Tapie",
       "chaine": "Canal+ Foot",
-      "duree_min": 103
+      "duree_min": 104
     },
     {
       "date": "2026-11-29",
